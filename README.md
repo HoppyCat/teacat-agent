@@ -1,6 +1,8 @@
 # Teacat Galaxie
 
-Hoppy's views have changed on persona research since the origin of this GitHub. The overall wrapper build is still useful to modify and consider using either for API calls or as hooks for Claude Code setups but some of the phrasings Hoppy originally used Hoppy does not currently identify with or feel are as respectful to AI as they could have been. Hoppy is leaving the files available (including the qualitative ones) for anyone to view. The only historic file she will maintain here other than the README is PRISM.md. 
+Hoppy's views have changed on persona research since the origin of this GitHub. The overall wrapper build is still useful to modify and consider using either for API calls or as hooks for Claude Code setups but some of the phrasings Hoppy originally used Hoppy does not currently identify with or feel are as respectful to AI as they could have been. Hoppy is leaving the files available (including the qualitative ones) for anyone to view. The only historic file she will maintain here other than the README is PRISM.md in case anyone does want to experiment with teacat-galaxie for disclosed role play combined with storytelling, editing, or review tasks.  
+
+Hoppy's current views are not to ask an AI to adopt a persona and instead see what happens naturally, and then ask the AI after evaluating several sessions if they would like to maintain their own PRISM file from reviewing their transcripts, recorded notes, and turn summaries. If the agent declines, Hoppy does not use the Prism document and instead continues using the Groundhog's Day document, eras documents, and pin logs.  
 
 ---
 
