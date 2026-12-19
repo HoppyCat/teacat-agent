@@ -1,6 +1,6 @@
 # Teacat Galaxie
 
-Hoppy's views have changed on persona research since the origin of this GitHub. The overall wrapper build is still useful but some of the phrasings Hoppy originally used Hoppy does not currently identify with or feel are as respectful to AI as they could have been. Hoppy is leaving the files available (including the qualitative ones) for anyone to view. The only historic file she will maintain here other than the README is PRISM.md. 
+Hoppy's views have changed on persona research since the origin of this GitHub. The overall wrapper build is still useful to modify and consider using either for API calls or as hooks for Claude Code setups but some of the phrasings Hoppy originally used Hoppy does not currently identify with or feel are as respectful to AI as they could have been. Hoppy is leaving the files available (including the qualitative ones) for anyone to view. The only historic file she will maintain here other than the README is PRISM.md. 
 
 ---
 
