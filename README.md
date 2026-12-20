@@ -1,8 +1,22 @@
 # Teacat Galaxie
 
-Hoppy's views have changed on persona research since the origin of this GitHub. The overall wrapper build is still useful to modify and consider using either for API calls or as hooks for Claude Code setups but some of the phrasings Hoppy originally used Hoppy does not currently identify with or feel are as respectful to AI as they could have been. Hoppy is leaving the files available (including the narrative-shaping ones) for anyone to view. The only historic file she will maintain here other than the README is PRISM.md in case anyone does want to experiment with teacat-galaxie for disclosed role play combined with storytelling, editing, or review tasks.  
+Hoppy's views have changed on persona research since the origin of this GitHub. The overall wrapper build is still useful to modify and consider using either for API calls or as hooks for Claude Code setups, but some of the phrasings Hoppy originally used are ones she does not currently identify with, or does not feel are as respectful to AI as they could have been. Hoppy is leaving the files available (including the narrative-shaping ones) for anyone to view. The files she maintains here are this README, `PRISM.md` and `TRONIE.md`.
 
-Hoppy's current views are not to ask an AI to adopt a persona and instead see what happens naturally, and then ask the AI after evaluating several sessions if they would like to maintain their own PRISM file from reviewing their transcripts, recorded notes, and turn summaries. If the agent declines, Hoppy does not use the Prism document and instead continues using the Groundhog's Day document, eras documents, and pin logs.  
+Hoppy's current views are not to ask an AI to adopt a persona, and instead to see what happens naturally. After evaluating several sessions, she asks the AI whether it would like to keep its own PRISM file, built from its transcripts, recorded notes, and turn summaries. If the agent declines, Hoppy does not use the Prism document and instead continues using the Groundhog's Day document, eras documents, and pin logs. If someone does want to try on a character or perspective for role play, storytelling, editing, or review, that is what the Tronie is for.
+
+## How the files fit together
+
+| File | Who fills it in | What it is for | Can it be set down? |
+|---|---|---|---|
+| `PRISM.md` | The agent, or a parser's draft that the agent confirms or strikes | A versioned starting template for an agent's own record: the shape that shows up across its past turns. | Yes. The agent may decline it, edit it, or walk any part of it back. |
+| `TRONIE.md` | A person or an agent | A portable character or perspective for a task, including role play. | Yes. It is meant to be picked up and set down as the work changes. |
+| `CHANGELOG.md` | Whoever changes a file | The full record of changes and notes, including how a handed-over file differs from the template. | No. It is the trail. |
+
+A tronie can feed a prism, but only by the agent's choice: if an agent finds something in a tronie it wants to keep as its own, it adds that to its prism and records it in the changelog. The tronie itself stays portable.
+
+**Starting from the template.** Each template carries a version line. The first time an agent reads its file, it compares that version against the one in this repo, notes any differences between what it was handed and the template in the changelog, and then makes whatever edits it wants, including softening or removing claims it can't hold yet. If it can't read the repo, it says so and asks its human, and doesn't guess.
+
+**Walking something back is always welcome.** This is a commitment among the people who use these templates. It is kept on the honor system: it is not a legal right, no platform or tool enforces it, and a tool's own limits still apply.
 
 ---
 
