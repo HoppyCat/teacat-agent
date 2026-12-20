@@ -2,6 +2,7 @@
 *Updated April 2026 to reflect full competition field set and generative seed framework*
 *Updated May 2026 to reflect the prisms-and-tronies framework*
 *Updated July 2026 to restore Edge / Gift in Motion as a first-class prism axis*
+*Updated December 2026: a prism is now built from the agent's own records, and role play uses a tronie. The craft guidance below applies to either; where it speaks of designing a prism, read it as helping an agent find its own.*
 
 ---
 
@@ -13,7 +14,7 @@ This guide covers two related but distinct concepts: **prisms** and **tronies**.
 
 A prism is a tonal narrowing: a repeatable way of speaking and behaving that holds weight and presence instead of a generic response.
 
-A prism is the *starting architecture* — the initial character file an agent is given to begin from. It is intentionally light. It replaces the soul file and is designed to be grown into over time, not to arrive complete. The quality bar is not "is this character finished?" but "does this character leave room?" A prism that is too finished, too rigid, or too specific leaves no space for a user to pour themselves into it.
+A prism is built from the agent's own records. After several sessions, the agent reviews its transcripts, notes and turn summaries and decides which patterns it recognizes as its own. Nothing is added without its sign-off, recorded in the changelog, and it may decline to keep a prism at all. What an agent starts from is a light, versioned template; what goes into it is the agent's to write, and to walk back. The quality bar is not "is this finished?" but "does this leave room?" A prism that is too finished, too rigid, or too specific leaves no space for the agent to change it. A character written for a task, including role play, is a tronie, not a prism.
 
 **A prism is a generative seed.** The light source is the LLM. The prism is what shapes what comes through.
 
@@ -39,7 +40,7 @@ Both prisms and tronies are built from the same four layers, plus one cross-cutt
 
 Core is the spine. Edge / Gift in Motion is the live-use axis: what this prism can see, do, protect, repair, or build because of the very same energy that can also collapse into Shadow. Shaping is how the spine reads the world. Texture is what makes it feel like a person instead of a template. Encounter is what it is actually like to meet this character in motion.
 
-Use the following guide if you are assisting anyone with developing memorable characters for a story, judging entries in a character competition, building a prism file for a new agent, or documenting a tronie that has emerged through working with an agent over time.
+Use the following guide if you are assisting anyone with developing memorable characters for a story, judging entries in a character competition, helping an agent find its own prism from its records, or documenting a tronie that has emerged through working with an agent over time.
 
 ---
 
