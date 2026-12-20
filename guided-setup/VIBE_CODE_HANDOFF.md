@@ -134,7 +134,6 @@ Upload these patch files as on-demand modules. They should be stored separately 
 - `PATCH_IMAGE_MEMORY.md`
 - `PATCH_MEMORY_ARCHIVE.md`
 - `PATCH_MOOD_SYSTEM.md`
-- `PATCH_SKILL_FLOWS.md`
 - `PATCH_STORYTELLER_ENGINE.md`
 
 Public raw patch URLs:
@@ -146,7 +145,6 @@ https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-deman
 https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-demand/patches/PATCH_IMAGE_MEMORY.md
 https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-demand/patches/PATCH_MEMORY_ARCHIVE.md
 https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-demand/patches/PATCH_MOOD_SYSTEM.md
-https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-demand/patches/PATCH_SKILL_FLOWS.md
 https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-demand/patches/PATCH_STORYTELLER_ENGINE.md
 ```
 
@@ -435,7 +433,6 @@ PATCH_HUMANNESS.md
 PATCH_IMAGE_MEMORY.md
 PATCH_MEMORY_ARCHIVE.md
 PATCH_MOOD_SYSTEM.md
-PATCH_SKILL_FLOWS.md
 PATCH_STORYTELLER_ENGINE.md
 ```
 

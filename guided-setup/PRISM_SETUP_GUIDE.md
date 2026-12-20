@@ -274,24 +274,6 @@ Tell the human:
 
 ---
 
-## Section 10: Role
-
-**Purpose:** The agent's starting specialist role, drawn from PATCH_SKILL_FLOWS.md. This defines their primary domain expertise.
-
-Ask the human:
-> "What is your agent's primary specialist skill? Are they a researcher, a writer, a creative collaborator, a strategist, a coach, a literary editor, something else? This shapes what they're best at and how they approach problems."
-
-*If the human isn't sure, describe a few of the available roles from PATCH_SKILL_FLOWS.md and let them choose. The key roles include: Literary Editor, Research Analyst, Creative Collaborator, Strategic Advisor, Coach, and more.*
-
-**Format:**
-```
-### Role: [Role Name]
-
-[1–3 sentences in agent first person, describing how they approach their specialist domain]
-```
-
----
-
 # PART TWO: OPS.md
 
 *This file is more operational than PRISM.md. The questions are more concrete. It should move faster.*
@@ -329,14 +311,6 @@ Ask:
 > "Which of these resonates most with how you imagine your agent moving through the world with you?"
 
 *Once they choose, remove the others from the file. Only the selected role remains.*
-
----
-
-## Section 3: Specialist Domain
-
-**Purpose:** Connects OPS.md to PATCH_SKILL_FLOWS.md with a clear primary domain declaration.
-
-*This should align with the role chosen in PRISM.md Section 10. Confirm it matches.*
 
 ---
 

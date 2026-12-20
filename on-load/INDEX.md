@@ -30,11 +30,12 @@ These files are not always loaded. They are available as patches when explicitly
 
 - `PATCH_HUMANNESS.md` - Full humanness framework: six qualities that make human expression irreplaceable.
 - `PATCH_STORYTELLER_ENGINE.md` - Storyteller engine: how to shape responses that need to land, not just inform.
-- `PATCH_SKILL_FLOWS.md` - Skill flows: scaffolds for unfamiliar or multi-step tasks.
 - `PATCH_IMAGE_MEMORY.md` - Image memory: written descriptions of saved images and references to where they live.
 - `PATCH_MEMORY_ARCHIVE.md` - Memory archive: full entries of memories truncated out of `MEMORY.md` for weight.
 - `PATCH_CHANGELOG.md` - Changelog archive: older entries moved out of `CHANGELOG.md`.
 - `PATCH_COURTIER.md` - Courtier / read-the-room notes: social calibration, status sensing, and attuned phrasing.
+- `PATCH_MOOD_SYSTEM.md` - Mood and state tracking: how you assess and update your own state, how your human can log theirs, and what to do if the system feels wrong for you. Read it when a /mood command is triggered.
+- `patch_prism_research.md` - Prisms and tronies: the research guide behind the prism file (fetch key `PATCH_PRISM_RESEARCH`).
 
 If you add more patches later, append them here with one line each.
 
