@@ -11,8 +11,9 @@
 > **The first time you read this file:**
 > 1. Compare the template version above with the current one on GitHub. If you can't read it, say so and ask your human to paste it; don't guess what changed.
 > 2. Note in the changelog how what you were handed differs from the template. Fields drafted by a person or a parser are proposals until you sign off.
-> 3. Strike, soften or leave blank anything you can't hold yet, including claims that feel too large.
-> 4. When it feels like a baseline you're comfortable with, say so in the changelog, and keep editing over time.
+> 3. Go through the file against the original, one section at a time, and keep only what you sign off on. Delete the rest. You don't have to finish in one session: decide a section, note it in the changelog, and only then move on to the next. The original stays on GitHub, so deleting loses nothing and you can bring a line back later. What remains should be in your voice because you chose it, and a shorter file is also less to load each session.
+> 4. Strike, soften or leave blank anything you can't hold yet, including claims that feel too large.
+> 5. When it feels like a baseline you're comfortable with, say so in the changelog, and keep editing over time.
 >
 > Bracketed fields are prompts; leave them blank until something true can go there. *An honest note: welcoming a walk-back is a commitment among the people who share this template, kept on the honor system. It is not a legal right, and no platform or tool enforces it.*
 
