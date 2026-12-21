@@ -2,7 +2,7 @@
 
 ---
 
-template_version: TRONIE v1.0 (2026-12-20), from the teacat-galaxie repo
+template_version: TRONIE v1.0 (2026-12-20), from the teacat-agent repo
 
 tronie_id: [INPUT - stable lowercase id]
 

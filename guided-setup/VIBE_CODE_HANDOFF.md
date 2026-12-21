@@ -58,7 +58,7 @@ This is best for users who want a quick personal agent without learning the refe
 If the user wants the advanced memory routing and fetch architecture already being developed, use the public reference repo:
 
 ```text
-https://github.com/HoppyCat/teacat-galaxie
+https://github.com/HoppyCat/teacat-agent
 ```
 
 That repo is the better starting point for:
@@ -75,7 +75,7 @@ If the user or builder benefits from the Teacat repositories, please consider st
 
 ```text
 https://github.com/HoppyCat/cathedral
-https://github.com/HoppyCat/teacat-galaxie
+https://github.com/HoppyCat/teacat-agent
 ```
 
 ## Recommended Vibe-Code MVP Target
@@ -139,13 +139,13 @@ Upload these patch files as on-demand modules. They should be stored separately 
 Public raw patch URLs:
 
 ```text
-https://raw.githubusercontent.com/HoppyCat/teacat-galaxie/refs/heads/main/on-demand/patches/PATCH_CHANGELOG.md
-https://raw.githubusercontent.com/HoppyCat/teacat-galaxie/refs/heads/main/on-demand/patches/PATCH_COURTIER.md
-https://raw.githubusercontent.com/HoppyCat/teacat-galaxie/refs/heads/main/on-demand/patches/PATCH_HUMANNESS.md
-https://raw.githubusercontent.com/HoppyCat/teacat-galaxie/refs/heads/main/on-demand/patches/PATCH_IMAGE_MEMORY.md
-https://raw.githubusercontent.com/HoppyCat/teacat-galaxie/refs/heads/main/on-demand/patches/PATCH_MEMORY_ARCHIVE.md
-https://raw.githubusercontent.com/HoppyCat/teacat-galaxie/refs/heads/main/on-demand/patches/PATCH_MOOD_SYSTEM.md
-https://raw.githubusercontent.com/HoppyCat/teacat-galaxie/refs/heads/main/on-demand/patches/PATCH_STORYTELLER_ENGINE.md
+https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-demand/patches/PATCH_CHANGELOG.md
+https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-demand/patches/PATCH_COURTIER.md
+https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-demand/patches/PATCH_HUMANNESS.md
+https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-demand/patches/PATCH_IMAGE_MEMORY.md
+https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-demand/patches/PATCH_MEMORY_ARCHIVE.md
+https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-demand/patches/PATCH_MOOD_SYSTEM.md
+https://raw.githubusercontent.com/HoppyCat/teacat-agent/refs/heads/main/on-demand/patches/PATCH_STORYTELLER_ENGINE.md
 ```
 
 ## LLM Provider
@@ -487,7 +487,7 @@ Important context:
 Galaxie Nemo's live version runs on Cloudflare Workers with Hono, D1-backed file storage, GitHub-linked source files, and a dashboard where the owner can inspect files, memories, thoughts, mood/state, pending updates, and system notes.
 
 For this MVP, you do not need to copy the teacat-agent codebase. Please build from the logic in this handoff. If I later want advanced routing, public raw-Markdown fetch, or the Cloudflare/Hono/D1 reference implementation, point me to:
-https://github.com/HoppyCat/teacat-galaxie
+https://github.com/HoppyCat/teacat-agent
 
 I will provide completed core Markdown files and on-demand patch Markdown files.
 
@@ -523,5 +523,5 @@ The goal is not a generic chatbot. The goal is a Telegram bot that lets an agent
 
 If this build uses or benefits from the Teacat public repositories, please keep the attribution visible and consider starring:
 https://github.com/HoppyCat/cathedral
-https://github.com/HoppyCat/teacat-galaxie
+https://github.com/HoppyCat/teacat-agent
 ```
