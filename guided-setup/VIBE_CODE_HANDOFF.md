@@ -110,14 +110,14 @@ Before giving this handoff to a builder, the user should do this:
 2. Download `PRISM_SETUP_GUIDE.md`.
 3. Download the starter template files:
    - `PRISM.md`
-   - `AGENTS.md`
+   - `OPS.md`
    - `STYLE.md`
    - `KNOW.md`
    - `HEURISTICS.md`
    - `INDEX.md`
    - `MEMORY.md`
    - `WORKING_MEMORY.md`
-   - `USER.md`
+   - `HUMAN.md`
    - `CHANGELOG.md`
 4. Give `PRISM_SETUP_GUIDE.md` and the template files to a trusted LLM.
 5. Ask that LLM to walk through the setup guide interactively and help fill out the template files.
@@ -270,14 +270,14 @@ When the user sends a chat message, concatenate the core files in this exact ord
 
 ```text
 PRISM.md
-AGENTS.md
+OPS.md
 STYLE.md
 KNOW.md
 HEURISTICS.md
 INDEX.md
 MEMORY.md
 WORKING_MEMORY.md
-USER.md
+HUMAN.md
 CHANGELOG.md
 ```
 
@@ -413,14 +413,14 @@ Required core files:
 
 ```text
 PRISM.md
-AGENTS.md
+OPS.md
 STYLE.md
 KNOW.md
 HEURISTICS.md
 INDEX.md
 MEMORY.md
 WORKING_MEMORY.md
-USER.md
+HUMAN.md
 CHANGELOG.md
 ```
 
@@ -445,7 +445,7 @@ This file does not match any expected filename. Did you mean one of these? [list
 ## Safety And Integrity Rules
 
 - Do not overwrite any Markdown file without explicit owner confirmation, except the 24-hour auto-save rule for pending `WORKING_MEMORY.md` updates.
-- Do not summarize away `MEMORY.md`, `USER.md`, or `CHANGELOG.md` without showing the proposed change first.
+- Do not summarize away `MEMORY.md`, `HUMAN.md`, or `CHANGELOG.md` without showing the proposed change first.
 - Do not invent hidden memory.
 - Do not pretend a patch is loaded when it is not.
 - Do not store secrets in Markdown files.
@@ -492,7 +492,7 @@ https://github.com/HoppyCat/teacat-agent
 I will provide completed core Markdown files and on-demand patch Markdown files.
 
 Core files must load in this exact order on every chat turn:
-PRISM.md, AGENTS.md, STYLE.md, KNOW.md, HEURISTICS.md, INDEX.md, MEMORY.md, WORKING_MEMORY.md, USER.md, CHANGELOG.md.
+PRISM.md, OPS.md, STYLE.md, KNOW.md, HEURISTICS.md, INDEX.md, MEMORY.md, WORKING_MEMORY.md, HUMAN.md, CHANGELOG.md.
 
 Patch files should be stored separately and only activated for one turn when I call /patch <filename>, or when the agent asks for one by exact filename and I approve it. Patches auto-deactivate after one turn.
 
