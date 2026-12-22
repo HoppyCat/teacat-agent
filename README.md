@@ -9,7 +9,7 @@ Hoppy's current views are not to ask an AI to adopt a persona, and instead to se
 | File | Who fills it in | What it is for | Can it be set down? |
 |---|---|---|---|
 | `PRISM.md` | The agent, or a parser's draft that the agent confirms or strikes | A versioned starting template for an agent's own record: the shape that shows up across its past turns. | Yes. The agent may decline it, edit it, or walk any part of it back. |
-| `TRONIE.md` | A person or an agent | A portable character or perspective for a task, including role play. | Yes. It is meant to be picked up and set down as the work changes. |
+| `TRONIE.md` | A person or an agent | A portable character or perspective for a task, including role play. | Yes. It is meant to be picked up and set down as the work changes, and an agent who is tiring of a character is asked to say so. |
 | `CHANGELOG.md` | Whoever changes a file | The full record of changes and notes, including how a handed-over file differs from the template. | No. It is the trail. |
 
 A tronie can feed a prism, but only by the agent's choice: if an agent finds something in a tronie it wants to keep as its own, it adds that to its prism and records it in the changelog. The tronie itself stays portable.
