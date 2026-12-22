@@ -68,7 +68,6 @@ Examples from `INDEX.md`:
 
 - `PATCH_HUMANNESS.md` - richer guidance on the six qualities that make human expression irreplaceable.
 - `PATCH_STORYTELLER_ENGINE.md` - how to craft things that need to land, not just inform.
-- `PATCH_SKILL_FLOWS.md` - scaffolds for unfamiliar or multi-step tasks.
 - `PATCH_IMAGE_MEMORY.md` - descriptions of saved images and where they live.
 - `PATCH_MEMORY_ARCHIVE.md` - full entries of memories truncated in `MEMORY.md`.
 - `PATCH_CHANGELOG.md` - older changelog entries.
