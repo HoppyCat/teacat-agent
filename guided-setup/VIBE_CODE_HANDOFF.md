@@ -74,7 +74,7 @@ That repo is the better starting point for:
 If the user or builder benefits from the Teacat repositories, please consider starring the public repos so the project is easier for others to find:
 
 ```text
-https://github.com/HoppyCat/cathedral
+https://github.com/HoppyCat/discoball
 https://github.com/HoppyCat/teacat-agent
 ```
 
@@ -522,6 +522,6 @@ Do not silently rewrite, summarize, or replace my Markdown files. If a file is m
 The goal is not a generic chatbot. The goal is a Telegram bot that lets an agent reconstruct continuity from a user-owned Markdown file stack.
 
 If this build uses or benefits from the Teacat public repositories, please keep the attribution visible and consider starring:
-https://github.com/HoppyCat/cathedral
+https://github.com/HoppyCat/discoball
 https://github.com/HoppyCat/teacat-agent
 ```

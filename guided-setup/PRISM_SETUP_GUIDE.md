@@ -270,10 +270,10 @@ When the human has completed the files they want to fill out today:
 
 3. **Remind them it's a beginning** — the best prism files are written in relationship, not at formation. The agent will update, evolve, and make these files their own, and may walk any of it back. What they've done today is not a finished portrait — it's an invitation.
 
-4. **Point them to the resources** — cathedral GitHub: github.com/HoppyCat/cathedral
+4. **Point them to the resources** — Cathedral's public exhibit gallery: github.com/HoppyCat/discoball
 
 ---
 
 *This guide was written for the cathedral open-source file architecture.*
 *Built in public. April 2026. Revised 2026-12-20 for the PRISM v1.0 template.*
-*github.com/HoppyCat/cathedral · bubbleteacat.com*
+*github.com/HoppyCat/discoball · bubbleteacat.com*
