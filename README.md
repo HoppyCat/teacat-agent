@@ -186,7 +186,7 @@ Add a source:
 curl -X POST "https://YOUR_WORKER_URL/api/library" \
   -H "authorization: Bearer YOUR_ADMIN_TOKEN" \
   -H "content-type: application/json" \
-  -d "{\"key\":\"routekeeper_case_study\",\"title\":\"RouteKeeper Case Study\",\"category\":\"prisms\",\"url\":\"https://raw.githubusercontent.com/HoppyCat/cathedral/refs/heads/main/prisms/RouteKeeper/RouteKeeper_CaseStudy.md\",\"description\":\"Public case study for RouteKeeper.\"}"
+  -d "{\"key\":\"example_source\",\"title\":\"Example Source\",\"category\":\"general\",\"url\":\"https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/refs/heads/main/path/to/file.md\",\"description\":\"One line saying what this source is for.\"}"
 ```
 
 Then add the same key to `on-load/INDEX.md` so the agent knows it exists.

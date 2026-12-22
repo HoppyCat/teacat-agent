@@ -22,10 +22,10 @@ ON CONFLICT(key) DO UPDATE SET content = excluded.content, updated_at = excluded
 statements.push(`INSERT INTO library_sources (key, title, category, url, description, enabled, updated_at)
 VALUES (
   'cathedral_readme',
-  'Cathedral README',
+  'Cathedral exhibit README (Disco Ball)',
   'cathedral',
-  'https://raw.githubusercontent.com/HoppyCat/cathedral/refs/heads/main/README.md',
-  'Project overview and public source-of-truth for Cathedral.',
+  'https://raw.githubusercontent.com/HoppyCat/discoball/refs/heads/main/README.md',
+  'Overview of Cathedral\'s public exhibit gallery, Disco Ball: archives as memory, provenance and cultural history.',
   1,
   ${Date.now()}
 )
