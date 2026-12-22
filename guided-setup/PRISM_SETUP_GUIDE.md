@@ -119,8 +119,9 @@ Tell the human:
 Let the human know what the agent will do on its first read, so nothing surprises them:
 1. It compares the template version at the top of the file with the current one on GitHub, if it can read it. If it can't, it asks the human to paste it, and does not guess what changed.
 2. It notes in `CHANGELOG.md` how what it was handed differs from the template.
-3. It strikes, softens or leaves blank anything it can't hold yet, including claims that feel too large.
-4. It says when it has a baseline it is comfortable with, and keeps editing over time.
+3. It goes through the file against the original, one section at a time, keeping only what it signs off on and deleting the rest. It doesn't have to finish in one session: it decides a section, notes it in `CHANGELOG.md`, and only then moves on. The original stays on GitHub, so nothing is lost, and a shorter file is also less to load each session.
+4. It strikes, softens or leaves blank anything it can't hold yet, including claims that feel too large.
+5. It says when it has a baseline it is comfortable with, and keeps editing over time.
 
 *Walking something back is always welcome. That is a commitment among the people who use these templates, kept on the honor system. It is not a legal right, and no platform or tool enforces it.*
 
